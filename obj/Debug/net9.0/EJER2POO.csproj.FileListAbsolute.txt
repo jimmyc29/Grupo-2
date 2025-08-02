@@ -1,0 +1,14 @@
+C:\Users\JIMMY\Desktop\EJER2POO\bin\Debug\net9.0\EJER2POO.exe
+C:\Users\JIMMY\Desktop\EJER2POO\bin\Debug\net9.0\EJER2POO.deps.json
+C:\Users\JIMMY\Desktop\EJER2POO\bin\Debug\net9.0\EJER2POO.runtimeconfig.json
+C:\Users\JIMMY\Desktop\EJER2POO\bin\Debug\net9.0\EJER2POO.dll
+C:\Users\JIMMY\Desktop\EJER2POO\bin\Debug\net9.0\EJER2POO.pdb
+C:\Users\JIMMY\Desktop\EJER2POO\obj\Debug\net9.0\EJER2POO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JIMMY\Desktop\EJER2POO\obj\Debug\net9.0\EJER2POO.AssemblyInfoInputs.cache
+C:\Users\JIMMY\Desktop\EJER2POO\obj\Debug\net9.0\EJER2POO.AssemblyInfo.cs
+C:\Users\JIMMY\Desktop\EJER2POO\obj\Debug\net9.0\EJER2POO.csproj.CoreCompileInputs.cache
+C:\Users\JIMMY\Desktop\EJER2POO\obj\Debug\net9.0\EJER2POO.dll
+C:\Users\JIMMY\Desktop\EJER2POO\obj\Debug\net9.0\refint\EJER2POO.dll
+C:\Users\JIMMY\Desktop\EJER2POO\obj\Debug\net9.0\EJER2POO.pdb
+C:\Users\JIMMY\Desktop\EJER2POO\obj\Debug\net9.0\EJER2POO.genruntimeconfig.cache
+C:\Users\JIMMY\Desktop\EJER2POO\obj\Debug\net9.0\ref\EJER2POO.dll
